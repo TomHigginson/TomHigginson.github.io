@@ -2,6 +2,7 @@
             "Arsenal": { bg: "#EF0107", fg: "#FFFFFF" },
             "Aston Villa": { bg: "#95BFE5", fg: "#670E36" },
             "AFC Bournemouth": { bg: "#DA291C", fg: "#000000" },
+            "Bournemouth": { bg: "#DA291C", fg: "#000000" },
             "Birmingham City": { bg: "#20377eff", fg: "#fec700ff" },
             "Blackburn Rovers": { bg: "#003366", fg: "#FFFFFF" },
             "Bolton Wanderers": { bg: "rgb(255, 255, 255)", fg: "rgb(0, 30, 255)" },
@@ -51,6 +52,7 @@
 
         const teamLogos = {
             "AFC Bournemouth": "/Logos/PremierLeague/600.png",
+            "Bournemouth": "/Logos/PremierLeague/600.png",
             "Arsenal": "/Logos/PremierLeague/602.png",
             "Aston Villa": "/Logos/PremierLeague/603.png",
             "Birmingham City": "/Logos/Championship/609.png",
