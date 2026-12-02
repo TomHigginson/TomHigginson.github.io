@@ -1,265 +1,245 @@
 ﻿Name,League,Position,Team
-Lewis,Premier League,1,Manchester City
-Lewis,Premier League,2,Liverpool
-Lewis,Premier League,3,Chelsea
-Lewis,Premier League,4,Arsenal
-Lewis,Premier League,5,Newcastle United
-Lewis,Premier League,6,Aston Villa
-Lewis,Premier League,7,Tottenham Hotspur
-Lewis,Premier League,8,Manchester United
+Lewis,Premier League,1,Arsenal
+Lewis,Premier League,2,Manchester City 
+Lewis,Premier League,3,Liverpool
+Lewis,Premier League,4,Manchester United
+Lewis,Premier League,5,Tottenham Hotspur
+Lewis,Premier League,6,Chelsea
+Lewis,Premier League,7,Aston Villa
+Lewis,Premier League,8,Bournemouth
 Lewis,Premier League,9,Brighton & Hove Albion
-Lewis,Premier League,10,Everton
-Lewis,Premier League,11,Crystal Palace
-Lewis,Premier League,12,Fulham
-Lewis,Premier League,13,Nottingham Forest
-Lewis,Premier League,14,AFC Bournemouth
-Lewis,Premier League,15,West Ham United
-Lewis,Premier League,16,Wolverhampton Wanderers
-Lewis,Premier League,17,Leeds United
-Lewis,Premier League,18,Burnley
-Lewis,Premier League,19,Brentford
-Lewis,Premier League,20,Sunderland
-Lewis,Championship,1,Leicester City
-Lewis,Championship,2,Sheffield United
-Lewis,Championship,3,Birmingham City
+Lewis,Premier League,10,Leeds United
+Lewis,Premier League,11,Newcastle United
+Lewis,Premier League,12,Brentford
+Lewis,Premier League,13,Everton
+Lewis,Premier League,14,Sunderland
+Lewis,Premier League,15,Crystal Palace
+Lewis,Premier League,16,Nottingham Forest
+Lewis,Premier League,17,Coventry City
+Lewis,Premier League,18,Ipswich Town
+Lewis,Premier League,19,Fulham 
+Lewis,Premier League,20,Hull City
+Lewis,Championship,1,West Ham United
+Lewis,Championship,2,Burnely
+Lewis,Championship,3,Wolverhampton Wanderers
 Lewis,Championship,4,Southampton
-Lewis,Championship,5,Norwich City
-Lewis,Championship,6,Coventry City
-Lewis,Championship,7,Swansea City
-Lewis,Championship,8,Middlesbrough
-Lewis,Championship,9,Wrexham
-Lewis,Championship,10,West Bromwich Albion
-Lewis,Championship,11,Millwall
-Lewis,Championship,12,Ipswich Town
-Lewis,Championship,13,Watford
-Lewis,Championship,14,Bristol City
-Lewis,Championship,15,Stoke City
+Lewis,Championship,5,Wrexham
+Lewis,Championship,6,Birmingham City
+Lewis,Championship,7,Middlesbrough
+Lewis,Championship,8,Sheffield United
+Lewis,Championship,9,Millwall
+Lewis,Championship,10,Bristol City
+Lewis,Championship,11,Derby County
+Lewis,Championship,12,Swansea City
+Lewis,Championship,13,Norwich City
+Lewis,Championship,14,West Bromwich Albion
+Lewis,Championship,15,Preson North End
 Lewis,Championship,16,Blackburn Rovers
-Lewis,Championship,17,Preston North End
-Lewis,Championship,18,Queens Park Rangers
-Lewis,Championship,19,Oxford United
-Lewis,Championship,20,Derby County
-Lewis,Championship,21,Portsmouth
+Lewis,Championship,17,Stoke City
+Lewis,Championship,18,Watford
+Lewis,Championship,19,Portsmouth
+Lewis,Championship,20,Queens Park Rangers
+Lewis,Championship,21,Cardiff City
 Lewis,Championship,22,Charlton Athletic
-Lewis,Championship,23,Hull City
-Lewis,Championship,24,Sheffield Wednesday
-Cai,Premier League,1,Manchester City
-Cai,Premier League,2,Arsenal
-Cai,Premier League,3,Liverpool
-Cai,Premier League,4,Newcastle United
-Cai,Premier League,5,Chelsea
-Cai,Premier League,6,Tottenham Hotspur
+Lewis,Championship,23,Lincoln City
+Lewis,Championship,24,Bolton Wanderers
+Cai,Premier League,1,Arsenal
+Cai,Premier League,2,Chelsea
+Cai,Premier League,3,Mancester City 
+Cai,Premier League,4,Liverpool
+Cai,Premier League,5,Tottenham Hotspur
+Cai,Premier League,6,Brighton & Hove Albion
 Cai,Premier League,7,Aston Villa
 Cai,Premier League,8,Manchester United
-Cai,Premier League,9,Crystal Palace
-Cai,Premier League,10,Fulham
-Cai,Premier League,11,AFC Bournemouth
-Cai,Premier League,12,Brighton & Hove Albion
-Cai,Premier League,13,Wolverhampton Wanderers
-Cai,Premier League,14,Brentford
-Cai,Premier League,15,Everton
-Cai,Premier League,16,Nottingham Forest
-Cai,Premier League,17,Leeds United
-Cai,Premier League,18,West Ham United
-Cai,Premier League,19,Sunderland
-Cai,Premier League,20,Burnley
-Cai,Championship,1,Leicester City
-Cai,Championship,2,Sheffield United
-Cai,Championship,3,Birmingham City
-Cai,Championship,4,Wrexham
-Cai,Championship,5,Southampton
-Cai,Championship,6,Coventry City
-Cai,Championship,7,West Bromwich Albion
-Cai,Championship,8,Norwich City
-Cai,Championship,9,Swansea City
-Cai,Championship,10,Ipswich Town
-Cai,Championship,11,Stoke City
-Cai,Championship,12,Bristol City
-Cai,Championship,13,Watford
-Cai,Championship,14,Hull City
-Cai,Championship,15,Middlesbrough
-Cai,Championship,16,Millwall
-Cai,Championship,17,Blackburn Rovers
-Cai,Championship,18,Oxford United
-Cai,Championship,19,Portsmouth
+Cai,Premier League,9,Nottingham Forest
+Cai,Premier League,10,Newcastle United
+Cai,Premier League,11,Brentford
+Cai,Premier League,12,Bournemouth
+Cai,Premier League,13,Fulham 
+Cai,Premier League,14,Everton
+Cai,Premier League,15,Crystal Palace
+Cai,Premier League,16,Leeds United
+Cai,Premier League,17,Coventry City
+Cai,Premier League,18,Sunderland
+Cai,Premier League,19,Ipswich Town
+Cai,Premier League,20,Hull City
+Cai,Championship,1,West Ham United
+Cai,Championship,2,Middlesbrough
+Cai,Championship,3,Wolverhampton Wanderers
+Cai,Championship,4,Southampton
+Cai,Championship,5,Wrexham
+Cai,Championship,6,Norwich City
+Cai,Championship,7,Burnley
+Cai,Championship,8,Sheffield United
+Cai,Championship,9,Millwall
+Cai,Championship,10,Bristol City
+Cai,Championship,11,Birmingham City
+Cai,Championship,12,Swansea City
+Cai,Championship,13,Stoke City
+Cai,Championship,14,Queens Park Rangers
+Cai,Championship,15,Derby County
+Cai,Championship,16,Watford
+Cai,Championship,17,Portsmouth
+Cai,Championship,18,West Bromwich Albion
+Cai,Championship,19,Cardiff City
 Cai,Championship,20,Preston North End
-Cai,Championship,21,Derby County
-Cai,Championship,22,Charlton Athletic
-Cai,Championship,23,Queens Park Rangers
-Cai,Championship,24,Sheffield Wednesday
-Tom,Premier League,1,Liverpool
+Cai,Championship,21,Charlton Athletic
+Cai,Championship,22,Blackburn Rovers
+Cai,Championship,23,Lincoln City
+Cai,Championship,24,Bolton Wanderers
+Tom,Premier League,1,Arsenal
 Tom,Premier League,2,Chelsea
-Tom,Premier League,3,Manchester City
-Tom,Premier League,4,Arsenal
-Tom,Premier League,5,Aston Villa
-Tom,Premier League,6,Tottenham Hotspur
-Tom,Premier League,7,Manchester United
-Tom,Premier League,8,Newcastle United
-Tom,Premier League,9,AFC Bournemouth
-Tom,Premier League,10,Fulham
-Tom,Premier League,11,Crystal Palace
-Tom,Premier League,12,Brighton & Hove Albion
-Tom,Premier League,13,Everton
-Tom,Premier League,14,Nottingham Forest
-Tom,Premier League,15,West Ham United
-Tom,Premier League,16,Sunderland
-Tom,Premier League,17,Wolverhampton Wanderers
-Tom,Premier League,18,Brentford
-Tom,Premier League,19,Leeds United
-Tom,Premier League,20,Burnley
-Tom,Championship,1,Ipswich Town
-Tom,Championship,2,Birmingham City
-Tom,Championship,3,Leicester City
-Tom,Championship,4,Southampton
-Tom,Championship,5,Sheffield United
-Tom,Championship,6,Coventry City
-Tom,Championship,7,Norwich City
-Tom,Championship,8,West Bromwich Albion
-Tom,Championship,9,Wrexham
-Tom,Championship,10,Swansea City
-Tom,Championship,11,Queens Park Rangers
-Tom,Championship,12,Middlesbrough
-Tom,Championship,13,Bristol City
-Tom,Championship,14,Stoke City
-Tom,Championship,15,Watford
-Tom,Championship,16,Millwall
-Tom,Championship,17,Derby County
-Tom,Championship,18,Blackburn Rovers
-Tom,Championship,19,Oxford United
-Tom,Championship,20,Charlton Athletic
-Tom,Championship,21,Preston North End
-Tom,Championship,22,Portsmouth
-Tom,Championship,23,Hull City
-Tom,Championship,24,Sheffield Wednesday
-Ben,Premier League,1,Liverpool
-Ben,Premier League,2,Manchester City
-Ben,Premier League,3,Arsenal
-Ben,Premier League,4,Chelsea
-Ben,Premier League,5,Aston Villa
-Ben,Premier League,6,Crystal Palace
-Ben,Premier League,7,Tottenham Hotspur
-Ben,Premier League,8,Newcastle United
-Ben,Premier League,9,Manchester United
+Tom,Premier League,3,Manchester City 
+Tom,Premier League,4,Aston Villa
+Tom,Premier League,5,Liverpool
+Tom,Premier League,6,Manchester United
+Tom,Premier League,7,Brentford
+Tom,Premier League,8,Tottenham Hotspur
+Tom,Premier League,9,Brighton & Hove Albion
+Tom,Premier League,10,Newcastle United
+Tom,Premier League,11,Everton
+Tom,Premier League,12,Crystal Palace
+Tom,Premier League,13,Bournemouth
+Tom,Premier League,14,Fulham 
+Tom,Premier League,15,Nottingham Forest
+Tom,Premier League,16,Coventry City
+Tom,Premier League,17,Sunderland
+Tom,Premier League,18,Leeds United
+Tom,Premier League,19,Ipswich Town
+Tom,Premier League,20,Hull City
+Tom,Championship,1,West Ham United
+Tom,Championship,2,Southampton
+Tom,Championship,3,Wolverhampton Wanderers
+Tom,Championship,4,Wrexham
+Tom,Championship,5,Burnley
+Tom,Championship,6,Middlesbrough
+Tom,Championship,7,Millwall
+Tom,Championship,8,Sheffield United
+Tom,Championship,9,Norwich City
+Tom,Championship,10,Bristol City
+Tom,Championship,11,Birmingham City
+Tom,Championship,12,Queens Park Rangers
+Tom,Championship,13,Swansea City
+Tom,Championship,14,Blackburn Rovers
+Tom,Championship,15,Derby County
+Tom,Championship,16,Watford
+Tom,Championship,17,Stoke City
+Tom,Championship,18,West Bromwich Albion
+Tom,Championship,19,Cardiff City
+Tom,Championship,20,Preston North End
+Tom,Championship,21,Lincoln City
+Tom,Championship,22,Charlton Athletic
+Tom,Championship,23,Bolton Wanderers
+Tom,Championship,24,Portsmouth
+Ben,Premier League,1,Arsenal
+Ben,Premier League,2,Chelsea
+Ben,Premier League,3,Manchester United
+Ben,Premier League,4,Manchester City 
+Ben,Premier League,5,Liverpool
+Ben,Premier League,6,Aston Villa
+Ben,Premier League,7,Bournemouth
+Ben,Premier League,8,Tottenham Hotspur
+Ben,Premier League,9,Brentford
 Ben,Premier League,10,Brighton & Hove Albion
-Ben,Premier League,11,AFC Bournemouth
-Ben,Premier League,12,Everton
-Ben,Premier League,13,Nottingham Forest
-Ben,Premier League,14,Wolverhampton Wanderers
-Ben,Premier League,15,Fulham
-Ben,Premier League,16,Leeds United
-Ben,Premier League,17,West Ham United
-Ben,Premier League,18,Sunderland
-Ben,Premier League,19,Brentford
-Ben,Premier League,20,Burnley
-Ben,Championship,1,Sheffield United
-Ben,Championship,2,Leicester City
-Ben,Championship,3,Birmingham City
-Ben,Championship,4,Coventry City
-Ben,Championship,5,Ipswich Town
-Ben,Championship,6,Southampton
-Ben,Championship,7,Swansea City
-Ben,Championship,8,West Bromwich Albion
-Ben,Championship,9,Bristol City
-Ben,Championship,10,Preston North End
-Ben,Championship,11,Watford
-Ben,Championship,12,Wrexham
-Ben,Championship,13,Derby County
-Ben,Championship,14,Millwall
-Ben,Championship,15,Norwich City
+Ben,Premier League,11,Leeds United
+Ben,Premier League,12,Crystal Palace
+Ben,Premier League,13,Everton
+Ben,Premier League,14,Nottingham Forest
+Ben,Premier League,15,Sunderland
+Ben,Premier League,16,Newcastle United
+Ben,Premier League,17,Fulham 
+Ben,Premier League,18,Coventry City
+Ben,Premier League,19,Ipswich Town
+Ben,Premier League,20,Hull City
+Ben,Championship,1,Burnley
+Ben,Championship,2,West Ham United
+Ben,Championship,3,Sheffield United
+Ben,Championship,4,Wrexham
+Ben,Championship,5,Middlesbrough
+Ben,Championship,6,Bristol City
+Ben,Championship,7,Birmingham City
+Ben,Championship,8,Watford
+Ben,Championship,9,Derby County
+Ben,Championship,10,Millwall
+Ben,Championship,11,Swansea City 
+Ben,Championship,12,Norwich City
+Ben,Championship,13,Preston North End
+Ben,Championship,14,West Bromwich Albion
+Ben,Championship,15,Southampton
 Ben,Championship,16,Blackburn Rovers
-Ben,Championship,17,Middlesbrough
-Ben,Championship,18,Charlton Athletic
-Ben,Championship,19,Portsmouth
-Ben,Championship,20,Sheffield Wednesday
-Ben,Championship,21,Oxford United
-Ben,Championship,22,Stoke City
-Ben,Championship,23,Queens Park Rangers
-Ben,Championship,24,Hull City
-Cathal,Premier League,1,Liverpool
-Cathal,Premier League,2,Arsenal
-Cathal,Premier League,3,Manchester City
-Cathal,Premier League,4,Chelsea
-Cathal,Premier League,5,Aston Villa
-Cathal,Premier League,6,Newcastle United
-Cathal,Premier League,7,Nottingham Forest
-Cathal,Premier League,8,Tottenham Hotspur
-Cathal,Premier League,9,Manchester United
-Cathal,Premier League,10,Brighton & Hove Albion
-Cathal,Premier League,11,Everton
-Cathal,Premier League,12,Crystal Palace
-Cathal,Premier League,13,AFC Bournemouth
-Cathal,Premier League,14,Brentford
-Cathal,Premier League,15,West Ham United
-Cathal,Premier League,16,Wolverhampton Wanderers
-Cathal,Premier League,17,Fulham
-Cathal,Premier League,18,Leeds United
-Cathal,Premier League,19,Burnley
-Cathal,Premier League,20,Sunderland
-Cathal,Championship,1,Ipswich Town
-Cathal,Championship,2,Southampton
-Cathal,Championship,3,Sheffield United
-Cathal,Championship,4,Leicester City
-Cathal,Championship,5,Coventry City
-Cathal,Championship,6,Birmingham City
-Cathal,Championship,7,Norwich City
-Cathal,Championship,8,Bristol City
-Cathal,Championship,9,Middlesbrough
-Cathal,Championship,10,Blackburn Rovers
-Cathal,Championship,11,West Bromwich Albion
-Cathal,Championship,12,Stoke City
-Cathal,Championship,13,Wrexham
-Cathal,Championship,14,Watford
-Cathal,Championship,15,Millwall
-Cathal,Championship,16,Queens Park Rangers
-Cathal,Championship,17,Swansea City
-Cathal,Championship,18,Hull City
-Cathal,Championship,19,Derby County
-Cathal,Championship,20,Charlton Athletic
-Cathal,Championship,21,Portsmouth
-Cathal,Championship,22,Sheffield Wednesday
-Cathal,Championship,23,Preston North End
-Cathal,Championship,24,Oxford United
+Ben,Championship,17,Stoke City
+Ben,Championship,18,Wolverhampton Wanderers
+Ben,Championship,19,Cardiff City
+Ben,Championship,20,Queens Park Rangers
+Ben,Championship,21,Bolton Wanderers
+Ben,Championship,22,Charlton Athletic
+Ben,Championship,23,Portsmouth
+Ben,Championship,24,Lincoln City
+Ivano,Championship,1,West Ham United
+Ivano,Championship,2,Wolverhampton Wanderers
+Ivano,Championship,3,Bristol City
+Ivano,Championship,4,Burnley
+Ivano,Championship,5,Portsmouth
+Ivano,Championship,6,Norwich City
+Ivano,Championship,7,Birmingham City
+Ivano,Championship,8,Sheffield United
+Ivano,Championship,9,Wrexham
+Ivano,Championship,10,Millwall
+Ivano,Championship,11,Derby County
+Ivano,Championship,12,West Bromwich Albion
+Ivano,Championship,13,Stoke City
+Ivano,Championship,14,Middlesbrough
+Ivano,Championship,15,Cardiff City
+Ivano,Championship,16,Queens Park Rangers
+Ivano,Championship,17,Southampton
+Ivano,Championship,18,Swansea City
+Ivano,Championship,19,Watford
+Ivano,Championship,20,Blackburn Rovers
+Ivano,Championship,21,Bolton Wanderers
+Ivano,Championship,22,Lincoln City
+Ivano,Championship,23,Preston North End
+Ivano,Championship,24,Charlton Athletic
 AB,Premier League,1,Arsenal
-AB,Premier League,2,Liverpool
+AB,Premier League,2,Chelsea
 AB,Premier League,3,Manchester City
-AB,Premier League,4,Chelsea
-AB,Premier League,5,Aston Villa
-AB,Premier League,6,Manchester United
-AB,Premier League,7,Newcastle United
-AB,Premier League,8,Tottenham Hotspur
-AB,Premier League,9,Nottingham Forest
+AB,Premier League,4,Manchester United
+AB,Premier League,5,Liverpool
+AB,Premier League,6,Tottenham Hotspur
+AB,Premier League,7,Aston Villa
+AB,Premier League,8,Bournemouth
+AB,Premier League,9,Everton
 AB,Premier League,10,Brighton & Hove Albion
-AB,Premier League,11,Crystal Palace
-AB,Premier League,12,Everton
-AB,Premier League,13,Fulham
-AB,Premier League,14,AFC Bournemouth
-AB,Premier League,15,West Ham United
-AB,Premier League,16,Wolverhampton Wanderers
-AB,Premier League,17,Sunderland
-AB,Premier League,18,Brentford
-AB,Premier League,19,Leeds United
-AB,Premier League,20,Burnley
-AB,Championship,1,Sheffield United
-AB,Championship,2,Leicester City
+AB,Premier League,11,Newcastle United
+AB,Premier League,12,Brentford
+AB,Premier League,13,Sunderland
+AB,Premier League,14,Fulham
+AB,Premier League,15,Crystal Palace
+AB,Premier League,16,Leeds United
+AB,Premier League,17,Nottingham Forest
+AB,Premier League,18,Coventry City
+AB,Premier League,19,Ipswich Town
+AB,Premier League,20,Hull City
+AB,Championship,1,West Ham United
+AB,Championship,2,Wolverhampton Wanderers
 AB,Championship,3,Southampton
-AB,Championship,4,Coventry City
-AB,Championship,5,Ipswich Town
-AB,Championship,6,West Bromwich Albion
-AB,Championship,7,Millwall
-AB,Championship,8,Middlesbrough
-AB,Championship,9,Bristol City
-AB,Championship,10,Birmingham City
-AB,Championship,11,Wrexham
-AB,Championship,12,Norwich City
-AB,Championship,13,Blackburn Rovers
-AB,Championship,14,Watford
-AB,Championship,15,Portsmouth
-AB,Championship,16,Swansea City
-AB,Championship,17,Stoke City
-AB,Championship,18,Queens Park Rangers
-AB,Championship,19,Hull City
-AB,Championship,20,Sheffield Wednesday
-AB,Championship,21,Preston North End
-AB,Championship,22,Charlton Athletic
-AB,Championship,23,Derby County
-AB,Championship,24,Oxford United
+AB,Championship,4,Middlesbrough
+AB,Championship,5,Burnley
+AB,Championship,6,Sheffield United
+AB,Championship,7,Birmingham City
+AB,Championship,8,Wrexham
+AB,Championship,9,Norwich City
+AB,Championship,10,Millwall
+AB,Championship,11,Stoke City
+AB,Championship,12,Derby County
+AB,Championship,13,Bristol City
+AB,Championship,14,West Bromwich Albion
+AB,Championship,15,Swansea City
+AB,Championship,16,Preston North End
+AB,Championship,17,Portsmouth
+AB,Championship,18,Watford 
+AB,Championship,19,Blackburn Rovers
+AB,Championship,20,Queens Park Rangers
+AB,Championship,21,Bolton Wanderers
+AB,Championship,22,Cardiff City
+AB,Championship,23,Charlton Athletic
+AB,Championship,24,Lincoln City

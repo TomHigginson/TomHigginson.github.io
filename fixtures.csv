@@ -1,0 +1,13 @@
+Side,Home Team,Home Goals,Away Goals,Away Team
+A,Quantum & Soft Matter,,,Cardiac Arrest
+B,Shooting Stars,,,IAC AA
+A,1/sqrt(2) (|a> + |b>),,,Back of the QET
+B,IAC A,,,Theory FC
+A,Quantum & Soft Matter,,,Back of the QET
+B,Shooting Stars,,,Theory FC
+A,Cardiac Arrest,,,1/sqrt(2) (|a> + |b>)
+B,IAC AA,,,IAC A
+A,Quantum & Soft Matter,,,1/sqrt(2) (|a> + |b>)
+B,Shooting Stars,,,IAC A
+A,Back of the QET,,,Cardiac Arrest
+B,Theory FC,,,IAC AA
