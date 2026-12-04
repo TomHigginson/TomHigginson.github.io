@@ -100,7 +100,9 @@ fetch("BristolPubs_subtotals_SeperateFood.csv")
     commentsBox.innerHTML = `
         <div style="
         background:#fff;
-        border:1px solid #ccc;
+        border:1px solid #ffffffff;
+        background: #ffffffff;
+        color: #080223;
         padding:12px;
         border-radius:8px;
         max-width:700px;
@@ -117,9 +119,9 @@ fetch("BristolPubs_subtotals_SeperateFood.csv")
 
     if (imgFile && imgFile.trim() !== "") {
     imgBox.innerHTML = `
-        <img src="images/${imgFile}" 
+        <img src="Images/${imgFile}" 
             alt="Image of ${pub.Name}"
-            style="max-width:400px;border-radius:10px;border:1px solid #ccc;">
+            style="max-width:400px;border-radius:10px;border:1px solid #bfb9b9ff;">
     `;
     } else {
     imgBox.innerHTML = `<p style="color:#777;font-style:italic;">No image available.</p>`;
